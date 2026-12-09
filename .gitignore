@@ -1,0 +1,6 @@
+# Full texts of Sílvia Garcia-Mandicó's publications are copyrighted by their
+# publishers/authors and must not be redistributed. Rebuild them locally from
+# the URLs in corpus/sources.csv (see corpus/README.md).
+corpus/raw/
+corpus/text/
+.DS_Store
